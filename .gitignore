@@ -1,0 +1,42 @@
+# =========================
+# Python / Environment
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# =========================
+# Project Specific Outputs
+# =========================
+# Ignore generated CSV reports so candidate data isn't pushed publicly
+*.csv
+NexScreener_Report.csv
+ATS_Screener_Report.csv
+
+# =========================
+# Streamlit Specific
+# =========================
+# Ignore secrets (keep config.toml if you want the dark theme to push to GitHub)
+.streamlit/secrets.toml
+
+# =========================
+# IDEs and Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
